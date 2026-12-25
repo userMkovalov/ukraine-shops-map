@@ -9109,7 +9109,7 @@
   },
   {
     "provider": "kyivstar",
-    "id": 4996,
+    "id": 5440,
     "name": "Kyivstar",
     "address": "вул Захисників України 37",
     "city": "Балаклія",
@@ -9217,7 +9217,7 @@
   },
   {
     "provider": "kyivstar",
-    "id": 4977,
+    "id": 5443,
     "name": "Kyivstar",
     "address": "вул Полтавська 91",
     "city": "Берестин",
@@ -9493,7 +9493,7 @@
   },
   {
     "provider": "kyivstar",
-    "id": 4973,
+    "id": 5441,
     "name": "Kyivstar",
     "address": "пл Центральна 4",
     "city": "Валки ",
@@ -9625,7 +9625,7 @@
   },
   {
     "provider": "kyivstar",
-    "id": 4755,
+    "id": 5455,
     "name": "Kyivstar",
     "address": "вул Центральна (Леніна) 65к",
     "city": "Вільногірськ",
@@ -10057,7 +10057,7 @@
   },
   {
     "provider": "kyivstar",
-    "id": 5425,
+    "id": 5454,
     "name": "Kyivstar",
     "address": "просп Олександра Поля 1/9",
     "city": "Дніпро",
@@ -10537,7 +10537,7 @@
   },
   {
     "provider": "kyivstar",
-    "id": 4976,
+    "id": 5450,
     "name": "Kyivstar",
     "address": "мкр мкрн. 1/2 11",
     "city": "Златопіль",
@@ -10573,7 +10573,7 @@
   },
   {
     "provider": "kyivstar",
-    "id": 4738,
+    "id": 5442,
     "name": "Kyivstar",
     "address": "вул Центральна 46",
     "city": "Золочів (Харківська)",
@@ -11461,7 +11461,7 @@
   },
   {
     "provider": "kyivstar",
-    "id": 5286,
+    "id": 5447,
     "name": "Kyivstar",
     "address": "вул Миру 123",
     "city": "Краснокутськ",
@@ -11485,7 +11485,7 @@
   },
   {
     "provider": "kyivstar",
-    "id": 5290,
+    "id": 5444,
     "name": "Kyivstar",
     "address": "просп Лесі Українки 74",
     "city": "Кременчук",
@@ -11509,7 +11509,7 @@
   },
   {
     "provider": "kyivstar",
-    "id": 5287,
+    "id": 5445,
     "name": "Kyivstar",
     "address": "вул Республіканська 61А",
     "city": "Кременчук",
@@ -11521,7 +11521,7 @@
   },
   {
     "provider": "kyivstar",
-    "id": 5371,
+    "id": 5446,
     "name": "Kyivstar",
     "address": "просп Свободи 47",
     "city": "Кременчук",
@@ -11797,7 +11797,7 @@
   },
   {
     "provider": "kyivstar",
-    "id": 4997,
+    "id": 5448,
     "name": "Kyivstar",
     "address": "вул Благовіщенська 14",
     "city": "Лозова",
@@ -11809,7 +11809,7 @@
   },
   {
     "provider": "kyivstar",
-    "id": 5143,
+    "id": 5456,
     "name": "Kyivstar",
     "address": "просп Володимирський 37а",
     "city": "Лубни",
@@ -12049,7 +12049,7 @@
   },
   {
     "provider": "kyivstar",
-    "id": 4975,
+    "id": 5449,
     "name": "Kyivstar",
     "address": "вул Шевченка 100",
     "city": "Люботин",
@@ -12781,7 +12781,7 @@
   },
   {
     "provider": "kyivstar",
-    "id": 4548,
+    "id": 5457,
     "name": "Kyivstar",
     "address": "вул Соборна 119",
     "city": "Подільськ",
@@ -13573,7 +13573,7 @@
   },
   {
     "provider": "kyivstar",
-    "id": 5364,
+    "id": 5451,
     "name": "Kyivstar",
     "address": "вул Благовіщенська (Горького) 24",
     "city": "Тростянець",
@@ -13777,7 +13777,7 @@
   },
   {
     "provider": "kyivstar",
-    "id": 5405,
+    "id": 5452,
     "name": "Kyivstar",
     "address": "вул Валентинівська (Блюхера) 37/128",
     "city": "Харків",
@@ -14341,7 +14341,7 @@
   },
   {
     "provider": "kyivstar",
-    "id": 5413,
+    "id": 5453,
     "name": "Kyivstar",
     "address": "вул Свободи (К.Маркса) 22",
     "city": "Шостка",
